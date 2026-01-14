@@ -1,0 +1,86 @@
+# ==========================
+# 🔐 SECURITY & SECRETS (Never Push These!)
+# ==========================
+.env
+.env.local
+secrets.json
+api_keys.txt
+
+# ==========================
+# 📂 DATA & PRIVATE CHATS
+# ==========================
+# Exclude all raw WhatsApp exports
+*.txt
+*.log
+
+# Exclude your processed data folders
+/parsed/
+/cleaned/
+/regrouped/
+
+# Exclude specific large data files
+*_cleaned.json
+*_regrouped.json
+
+# ==========================
+# 🐍 PYTHON BASICS
+# ==========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ==========================
+# 📦 VIRTUAL ENVIRONMENTS
+# ==========================
+venv/
+env/
+ENV/
+.env/
+.venv/
+
+# ==========================
+# 🟢 NODE.JS (for your cleaning script)
+# ==========================
+node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+
+# ==========================
+# 🗄️ DATABASES & VECTORS
+# ==========================
+# Ignore the local ChromaDB vector store (it's heavy and binary)
+chroma_langchain_db/
+chroma_db/
+*.sqlite3
+*.db
+
+# ==========================
+# 🖥️ OS GENERATED FILES
+# ==========================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
